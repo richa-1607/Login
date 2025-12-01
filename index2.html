@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page </title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: "Outfit", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+        }
+        .login{
+            /* Centring a Div */
+            width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+            /* Adding Pad */
+            padding: 20px;
+            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.438);
+            border-radius: 15px;
+            text-align: center;
+        }
+        .head{
+            font-weight: 500;
+            font-size: 50px;
+        }
+        .slogan{
+            font-size: 25px;
+            max-width: 300px;
+            width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .login{
+            margin-top: 100px;
+            input{
+                background-color: rgba(180, 215, 255, 0.363);
+                border: none;
+                padding: 10px;
+                font-size: 20px;
+                border-radius: 10px;
+                width: 80%;
+                margin: 10px;
+            }
+            .spacer{
+                height: 30px;
+            }
+            .rec{
+                text-align: right;
+                max-width: 92%;
+            }
+            .signin{
+                background-color: rgb(255,99,71);
+                border: none;
+                padding: 10px;
+                font-size: 20px;
+                border-radius: 10px;
+                width: 80%;
+                margin: 10px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .icons{
+                width: fit-content;
+                display: flex;
+                margin-left: auto;
+                margin-right: auto;
+                font-size: 40px;
+                .item{
+                    padding: 10px;
+                    border: 2px solid rgba(128, 128, 128, 0.527);
+                    margin: 30px;
+                    border-radius: 10px;
+                }
+            }
+            .member{
+                a{
+                    text-decoration: none;
+                    color: rgb(255,99,71);
+                }
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="login">
+        <div class="spacer"></div>
+        <div class="head">
+            Hello Again!
+        </div>
+        <div class="slogan">
+            Welcome back you've been missed!
+        </div>
+        <div class="spacer"></div>
+        <input type="text" placeholder="Enter Username"> <br>
+        <input type="password" placeholder="Enter Password"> <br>
+        <div class="rec">Recover Password</div>
+        <div class="signin">Sign in</div>
+        <div class="or">---- or continue with ----</div>
+        <div class="icons">
+            <div class="item">
+                <i class="fa-brands fa-google" style="color: rgb(0, 128, 6);"></i>
+            </div>
+            <div class="item">
+                <i class="fa-brands fa-github"></i>
+            </div>
+            <div class="item">
+                <i class="fa-brands fa-facebook" style="color: #005eff;"></i>
+            </div>
+        </div>
+        <div class="member">
+            Not a member? <a href="">Register Now</a>
+        </div>
+    </div>
+</body>
+</html>
